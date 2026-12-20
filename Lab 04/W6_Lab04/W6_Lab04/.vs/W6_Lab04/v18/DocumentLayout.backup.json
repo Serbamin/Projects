@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\minas\\OneDrive\\Desktop\\CISP 400\\Lab 04\\W6_Lab04\\W6_Lab04\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{739981DA-64D3-43A1-927A-ECBD65D806DA}|W6_Lab04.vcxproj|C:\\Users\\minas\\OneDrive\\Desktop\\CISP 400\\Lab 04\\W6_Lab04\\W6_Lab04\\Lab04_PacketLoop.asm||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{739981DA-64D3-43A1-927A-ECBD65D806DA}|W6_Lab04.vcxproj|solutionrelative:Lab04_PacketLoop.asm||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{739981DA-64D3-43A1-927A-ECBD65D806DA}|W6_Lab04.vcxproj|C:\\Users\\minas\\OneDrive\\Desktop\\CISP 400\\Lab 04\\Lab04_HomeLab.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Lab04_HomeLab.md",
+              "DocumentMoniker": "C:\\Users\\minas\\OneDrive\\Desktop\\CISP 400\\Lab 04\\Lab04_HomeLab.md",
+              "RelativeDocumentMoniker": "..\\..\\Lab04_HomeLab.md",
+              "ToolTip": "C:\\Users\\minas\\OneDrive\\Desktop\\CISP 400\\Lab 04\\Lab04_HomeLab.md",
+              "RelativeToolTip": "..\\..\\Lab04_HomeLab.md",
+              "ViewState": "AgIAABYAAAAAAAAAAAAuwCAAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-10-11T20:59:57.735Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Lab04_PacketLoop.asm",
+              "DocumentMoniker": "C:\\Users\\minas\\OneDrive\\Desktop\\CISP 400\\Lab 04\\W6_Lab04\\W6_Lab04\\Lab04_PacketLoop.asm",
+              "RelativeDocumentMoniker": "Lab04_PacketLoop.asm",
+              "ToolTip": "C:\\Users\\minas\\OneDrive\\Desktop\\CISP 400\\Lab 04\\W6_Lab04\\W6_Lab04\\Lab04_PacketLoop.asm",
+              "RelativeToolTip": "Lab04_PacketLoop.asm",
+              "ViewState": "AgIAAJYAAAAAAAAAAAAAAJsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-10-11T20:39:00.34Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
